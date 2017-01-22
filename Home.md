@@ -50,6 +50,7 @@ The encapsulating "frames" are comprised of four main elements:
 
 ## Message Structure
 The Data portion of the frame I will henceforth refer to as the Message. The names and encodings of the fields that comprise the Message are my best guess, and are by no means verified with SimpliSafe developers.  The fields of the Message are, in order:
+
 1. Vendor Code: 2 bytes, always 0xCC05 (this could actually be part of the Preamble)
 2. Payload Length Code (PLC): 1 byte, a code that signifies a Payload type and length
     * 0x00: 7 bytes, only seen in a Keypad Out of Range message
