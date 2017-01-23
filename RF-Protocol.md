@@ -15,6 +15,8 @@ The encapsulating "frames" are comprised of four main elements:
     * Base station frames: 0x3F
     * Other frames: Logic 0xF
 
+The elements for the specific device frames are ordered as prescribed below:
+
 ### Base Station Frames
 1. 150 periods of SYNC
 2. Preamble
