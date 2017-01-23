@@ -1,11 +1,12 @@
 From the timing diagrams on the FCC applications and sniffing the waveforms, the RF protocol was discovered and is described below.
 
 ##  Modulation
-The protocol uses on-off keying (OOK), so in the presence of the high frequency (315MHz or 433MHz) signal, there is a "high" pulse, and low pulse in its absence.  The receiver/transmitter pairs take care of this modulation, so the waveform seen by the Raspberry Pi (or other digital controller) is a series of high and low pulses of various duration.
+The protocol uses [on-off keying (OOK)](https://en.wikipedia.org/wiki/On-off_keying), so in the presence of the high frequency (315MHz or 433MHz) signal, there is a "high" pulse, and low pulse in its absence.  The receiver/transmitter pairs take care of this modulation, so the waveform seen by the Raspberry Pi (or other digital controller) is a series of high and low pulses of various duration.
 
 ## Framing
 The encapsulating "frames" are comprised of four main elements:
 * SYNC: a 500 Hz square wave, first low for 1 ms then high for 1 ms
+    * Note that the first low pulse is not observed, due to OOK
 * Preamble: comprised of a 2 ms low pulse, following by a 2 ms high pulse
 * Data: Least significant bit first, most significant byte first, encoded as follows:
     * Logic "1": 1 ms pulse (high or low)
