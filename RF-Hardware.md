@@ -1,0 +1,23 @@
+This page is to guide the selection of proper RF hardware to use with the code in this repository.
+
+<table>
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>Price</th>
+      <th>Results</th>
+    </tr
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://www.amazon.com/gp/product/B00UWBJ7GK/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1">SMAKN 315Mhz Kit</a></td>
+      <td>$5.22</td>
+      <td>TX works, RX range is only a few inches, even with antenna</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.amazon.com/gp/product/B00M2CUALS/ref=oh_aui_detailpage_o06_s00?ie=UTF8&psc=1">SMAKN 433MHz Kit</a></td>
+      <td>$6.66</td>
+      <td>TX works, RX range is only a few inches, even with antenna</td>
+    </tr>
+  </tbody>
+</table>
