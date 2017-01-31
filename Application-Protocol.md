@@ -1,4 +1,4 @@
-I will henceforth refer to the Data portion of the RF frame as a "Message", as it is the Python parent class name I chose for the application-layer protocol data unit.
+I will henceforth refer to the Data portion of the RF frame as a "Message", as it is the Python base class name I chose for the application-layer protocol data unit.
 
 # Message Structure
 The names and encodings of the fields that comprise the Message are my best guess, and are by no means verified with SimpliSafe developers. The fields of the Message are, in order:
@@ -13,7 +13,7 @@ The names and encodings of the fields that comprise the Message are my best gues
 3. Serial Number: 5 bytes, ASCII-encoded
     * If sent by a base station, the serial number of the destination keypad
     * Otherwise, the serial number of the device
-4. Payload: length varies, see individual Payload definitions
+4. Payload: length and content varies, see Payload Structure section
 5. Checksum: 1 byte, sum of Payload bytes (truncated to one byte)
 6. Footer: 6 bytes, only present in base station messages
     1. Base station serial number: 5 bytes, 6 hexadecimal characters "stuffed" into 5 bytes
@@ -29,4 +29,34 @@ The names and encodings of the fields that comprise the Message are my best gues
         * Sequence number: MSN, increments by one
         * Response type: LSN
             * 0x2: Status (non-keypad menu response)
-            * 0x6: Menu 
+            * 0x6: Menu
+
+# Payload Structure
+1. Header: 1-2 bytes
+2. Body: 0-4 bytes
+3. Footer: 1 byte, Event code
+
+## Base Station Messages
+1. Header: 2 bytes
+    1. Origin: 0x00
+    2. Message Type:
+        * 0x01: Response, to Keypad request
+        * 0x05: Update, unrequested
+2. Body: 0-4 bytes
+3. Footer: Keypad Event code
+
+## Keypad Messages
+1. Header: 1 byte
+    * Origin: 0x01
+2. Body: 0-4 bytes
+3. Footer: Keypad Event code
+
+## Sensor Messages
+1. Header: 1 byte
+    * Sequence: MSN
+    * Origin: LSN
+        * 0x2: Keychain Remote
+        * 0x3: Motion Sensor
+        * 0x4: Entry Sensor
+2. Body: 0 bytes
+3. Footer: Sensor Event code
