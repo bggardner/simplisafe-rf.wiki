@@ -1,7 +1,7 @@
 # Protocol Details
-* [RF Protocol](/bggardner/simplisafe-rf/wiki/RF Protocol)
-* [Application Protocol](/bggardner/simplisafe-rf/wiki/Application Protocol)
-* [RF Hardware](/bggardner/simplisafe-rf/wiki/RF Hardware)
+* [RF Protocol](/bggardner/simplisafe-rf/wiki/RF%20Protocol)
+* [Application Protocol](/bggardner/simplisafe-rf/wiki/Application%20Protocol)
+* [RF Hardware](/bggardner/simplisafe-rf/wiki/RF%20Hardware)
 
 # Python Class Tree
 * Message - Base class for all messages
