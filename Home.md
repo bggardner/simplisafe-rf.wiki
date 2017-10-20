@@ -16,7 +16,7 @@
             * BaseStationKeypadAddPanicButtonMenuResponse
             * BaseStationKeypadAddSmokeDetectorMenuResponse
             * BaseStationKeypadAddWaterSensorMenuResponse
-        * AbstractBaseStationkeypadSimpleStatusMessage
+        * AbstractBaseStationKeypadSimpleStatusMessage
             * BaseStationKeypadOffResponse
             * BaseStationKeypadTestModeOffResponse
             * BaseStationKeypadTestModeOnResponse
