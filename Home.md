@@ -100,11 +100,11 @@
             * _CoDetectorMessage*_
             * EntrySensorMessage
             * _FreezeSensorMessage*_
-            * _GlassbreakSensorMessage*_
+            * _GlassbreakSensorMessage_
             * KeychainRemoteMessage
             * MotionSensorMessage
             * _PanicButtonMessage*_
-            * _SmokeDetectorMessage*_
+            * _SmokeDetectorMessage_
             * _WaterSensorMessage*_
             * _* not implemented yet_
 * UniqueEnum - Python Enum with unique values
