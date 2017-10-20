@@ -103,7 +103,7 @@
             * _GlassbreakSensorMessage_
             * KeychainRemoteMessage
             * MotionSensorMessage
-            * _PanicButtonMessage*_
+            * _PanicButtonMessage_
             * _SmokeDetectorMessage_
             * _WaterSensorMessage*_
             * _* not implemented yet_
