@@ -22,7 +22,7 @@ This page is to guide the selection of proper RF hardware to use with the code i
     <tr>
       <td><a href="https://www.amazon.com/gp/product/B00HEDRHG6">RioRand 433Mhz Kit</a></td>
       <td>$10.99</td>
-      <td>Both work, range TBD</td>
+      <td>Both work, range is at least tens of meters</td>
     </tr>
   </tbody>
 </table>
