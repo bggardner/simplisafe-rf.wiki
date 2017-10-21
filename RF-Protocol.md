@@ -5,7 +5,7 @@ The protocol uses [on-off keying (OOK)](https://en.wikipedia.org/wiki/On-off_key
 
 ## Framing
 The encapsulating "frames" are comprised of four main elements:
-* SYNC: a 500 Hz square wave, first low for 1 ms then high for 1 ms
+* SYNC: Multiple periods of a 500 Hz square wave.  One period is first low for 1 ms, then high for 1 ms
     * Note that the first low pulse is not observed, due to OOK
 * Preamble: comprised of a 2 ms low pulse, following by a 2 ms high pulse
 * Data: Least significant bit first, most significant byte first, encoded as follows:
@@ -13,7 +13,7 @@ The encapsulating "frames" are comprised of four main elements:
     * Logic "0": 0.5 ms pulse (high or low)
 * End Delimiter (encoded like Data):
     * Base station frames: 0x3F
-    * Other frames: Logic 0xF
+    * Other frames: 0xF
 
 The elements for the specific device frames are ordered as prescribed below:
 
