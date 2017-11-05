@@ -46,14 +46,16 @@ The names and encodings of the fields that comprise the Message are my best gues
 3. Footer: Keypad Event code
 
 ## Keypad Messages
-1. Header: 1 byte
+1. Header: 2 byte
     * Origin: 0x01
+    * Sequence: MSN, increments by four
+    * Fixed Nibble: 0x4, LSN
 2. Body: 0-4 bytes
 3. Footer: Keypad Event code
 
 ## Sensor Messages
 1. Header: 1 byte
-    * Sequence: MSN
+    * Sequence: MSN, increments by one
     * Origin: LSN
         * 0x2: Keychain Remote
         * 0x3: Motion Sensor
