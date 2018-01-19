@@ -51,6 +51,7 @@
             * BaseStationKeypadExtendedStatusResponse
             * BaseStationKeypadExtendedStatusUpdate
         * BaseStationKeypadHomeResponse
+        * BaseStationKeypadPanicUpdate
         * BaseStationKeypadMenuPinResponse
             * BaseStationKeypadInvalidMenuPinResponse
             * BaseStationKeypadValidMenuPinResponse
