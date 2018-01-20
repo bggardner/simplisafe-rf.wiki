@@ -1,7 +1,7 @@
 From the timing diagrams on the FCC applications and sniffing the waveforms, the RF protocol was discovered and is described below.
 
 ##  Modulation
-The protocol uses [amplitude-shift keying (ASK)](https://en.wikipedia.org/wiki/Amplitude-shift_keying).  The RF receiver/transmitter pairs ([MICR211](http://ww1.microchip.com/downloads/en/DeviceDoc/micrf211.pdf)/[MICR112](http://ww1.microchip.com/downloads/en/DeviceDoc/MICRF112.pdf)) take care of this modulation, so the waveform seen by the Raspberry Pi (or other digital controller) is a series of high and low pulses of various duration.
+The protocol uses [amplitude-shift keying (ASK)](https://en.wikipedia.org/wiki/Amplitude-shift_keying).  The RF receiver/transmitter pairs ([MICR211](http://ww1.microchip.com/downloads/en/DeviceDoc/micrf211.pdf),[MICR213](http://ww1.microchip.com/downloads/en/DeviceDoc/micrf213.pdf)/[MICR112](http://ww1.microchip.com/downloads/en/DeviceDoc/MICRF112.pdf)) take care of this modulation, so the waveform seen by the Raspberry Pi (or other digital controller) is a series of high and low pulses of various duration.
 
 ## Framing
 The encapsulating "frames" are comprised of four main elements:
