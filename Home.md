@@ -41,9 +41,7 @@
             * BaseStationKeypadRemoveSmokeDetectorScrollMenuResponse
             * BaseStationKeypadRemoveWaterSensorScrollMenuResponse
         * BaseStationKeypadAwayResponse
-        * BaseStationKeypadDisarmPinResponse
-            * BaseStationKeypadInvalidDisarmPinResponse
-            * BaseStationkeypadValidDisarmPinResponse
+        * BaseStationKeypadAlarmPinResponse
         * BaseStationKeypadEnterMenuResponse
         * BaseStationKeypadEntrySensorUpdate
         * BaseStationKeypadExtendedStatusMessage
@@ -117,12 +115,45 @@
     * BaseStationKeypadStatusMessageTrait.ErrorFlags
     * BaseStationKeypadExtendedStatusMessage.ArmedStatusType
     * BaseStationKeypadExtendedStatusMessage.EntrySensorStatusType
-    * BaseStationKeypadDisarmPinResponse.ResponseType
+    * BaseStationKeypadAlarmPinResponse.ResponseType
+        * .INVALID
+        * .CANCEL_KEYPAD
+        * .CANCEL_KEYCHAIN_REMOTE
+        * _.CANCEL_PANIC_BUTTON_
+        * .CANCEL_MOTION_SENSOR
+        * .CANCEL_ENTRY_SENSOR
+        * _.CANCEL_GLASSBREAK_SENSOR_
+        * _.CANCEL_CO_DETECTOR_
+        * _.CANCEL_SMOKE_DETECTOR_
+        * _.CANCEL_WATER_SENSOR_
+        * _.CANCEL_FREEZE_SENSOR_
+        * .DISARM
     * BaseStationKeypadMenuPinResponse.ResponseType
     * AbstractBaseStationKeypadAddComponentSerialMenuResponse.ResponseType
     * BaseStationKeypadEntrySensorUpdate.UpdateType
     * SensorMessage.EventType
-
+        * KeypadMessage.EventType
+            * (many, see code)
+        * KeychainRemoteMessage.EventType
+            * .PANIC
+            * .AWAY
+            * .OFF
+        * PanicButtonMessage.EventType
+            * .BUTTON_PRESS
+        * MotionSensorMessage.EventType
+            * .HEARTBEAT
+            * .MOTION
+        * EntrySensorMessage.EventType
+            * .OPEN
+            * .CLOSED
+        * GlassbreakSensorMessage.EventType
+            * .HEARTBEAT
+            * .GLASSBREAK
+            * .GLASSBREAK_TEST
+        * SmokeDetectorMessage.EventType
+            * .HEARTBEAT
+            * .SMOKE
+            
 ## Trait Classes
 Trait classes are only used with multiple inheritance as the non-primary parent/superclass.  They provide common attributes and non-initilization methods for the classes that inherit them.
 * BaseStationKeypadMenuMessageTrait - Message regarding Keypad menu events
