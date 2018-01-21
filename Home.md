@@ -105,7 +105,7 @@
             * _PanicButtonMessage_
             * _SmokeDetectorMessage_
             * _WaterSensorMessage*_
-            * _* not implemented yet_
+            * _(* not implemented yet)_
 * UniqueEnum - Python Enum with unique values
     * Message.OriginType
     * KeypadMessage.EventType
@@ -119,15 +119,16 @@
         * .INVALID
         * .CANCEL_KEYPAD
         * .CANCEL_KEYCHAIN_REMOTE
-        * _.CANCEL_PANIC_BUTTON_
+        * _.CANCEL_PANIC_BUTTON_*
         * .CANCEL_MOTION_SENSOR
         * .CANCEL_ENTRY_SENSOR
-        * _.CANCEL_GLASSBREAK_SENSOR_
-        * _.CANCEL_CO_DETECTOR_
-        * _.CANCEL_SMOKE_DETECTOR_
-        * _.CANCEL_WATER_SENSOR_
-        * _.CANCEL_FREEZE_SENSOR_
+        * _.CANCEL_GLASSBREAK_SENSOR_*
+        * _.CANCEL_CO_DETECTOR_*
+        * _.CANCEL_SMOKE_DETECTOR_*
+        * _.CANCEL_WATER_SENSOR_*
+        * _.CANCEL_FREEZE_SENSOR_*
         * .DISARM
+        * _(* not implemented yet)_
     * BaseStationKeypadMenuPinResponse.ResponseType
     * BaseStationKeypadAddComponentSerialMenuResponse.ResponseType
     * BaseStationKeypadEntrySensorUpdate.UpdateType
