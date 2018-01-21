@@ -6,7 +6,7 @@
 # Python Class Tree
 * Message - Base class for all messages
     * BaseStationKeypadMessage - Message sent from a Base Station to a Keypad
-        * AbstractBaseStationKeypadAddComponentSerialMenuResponse
+        * BaseStationKeypadAddComponentSerialMenuResponse
             * BaseStationKeypadAddCoDetectorMenuResponse
             * BaseStationKeypadAddEntrySensorMenuResponse
             * BaseStationKeypadAddFreezeSensorMenuResponse
@@ -16,11 +16,11 @@
             * BaseStationKeypadAddPanicButtonMenuResponse
             * BaseStationKeypadAddSmokeDetectorMenuResponse
             * BaseStationKeypadAddWaterSensorMenuResponse
-        * AbstractBaseStationKeypadSimpleStatusMessage
+        * BaseStationKeypadSimpleStatusMessage
             * BaseStationKeypadOffResponse
             * BaseStationKeypadTestModeOffResponse
             * BaseStationKeypadTestModeOnResponse
-        * AbstractBaseStationKeypadSimpleMenuMessage
+        * BaseStationKeypadSimpleMenuMessage
             * BaseStationKeypadAddComponentMenuResponse
             * BaseStationKeypadChangePinConfirmMenuResponse
             * BaseStationKeypadChangePinMenuResponse
@@ -30,7 +30,7 @@
             * BaseStationKeypadClearSensorError3Update
             * BaseStationKeypadClearSensorError4Update
             * BaseStationKeypadExitMenuResponse
-        * AbstractBaseStationKeypadRemoveComponentScrollMenuResponse
+        * BaseStationKeypadRemoveComponentScrollMenuResponse
             * BaseStationKeypadRemoveCoDetectorScrollMenuResponse
             * BaseStationKeypadRemoveEntrySensorScrollMenuResponse
             * BaseStationKeypadRemoveFreezeSensorScrollMenuResponse
@@ -66,7 +66,7 @@
                 * KeypadDisarmPinRequest
                 * KeypadMenuPinRequest
                 * KeypadNewPinRequest
-            * AbstractKeypadSimpleRequest
+            * KeypadSimpleRequest
                 * KeypadAddComponentLastTypeMenuRequest
                 * KeypadAddComponentMenuRequest
                 * KeypadAwayRequest
@@ -83,7 +83,7 @@
                 * KeypadTestModeOnRequest
                 * KeypadTestModeOffRequest
             * KeypadPrefixRequest
-            * AbstractKeypadModifyComponentRequest
+            * KeypadModifyComponentRequest
                 * KeypadAddCoDectectorMenuRequest
                 * KeypadAddEntrySensorMenuRequest
                 * KeypadAddFreezeSensorMenuRequest
@@ -129,7 +129,7 @@
         * _.CANCEL_FREEZE_SENSOR_
         * .DISARM
     * BaseStationKeypadMenuPinResponse.ResponseType
-    * AbstractBaseStationKeypadAddComponentSerialMenuResponse.ResponseType
+    * BaseStationKeypadAddComponentSerialMenuResponse.ResponseType
     * BaseStationKeypadEntrySensorUpdate.UpdateType
     * SensorMessage.EventType
         * KeypadMessage.EventType
