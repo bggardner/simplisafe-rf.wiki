@@ -48,6 +48,7 @@
             * BaseStationKeypadExtendedStatusRemoteUpdate
             * BaseStationKeypadExtendedStatusResponse
             * BaseStationKeypadExtendedStatusUpdate
+            * BaseStationKeypadPowerOnUpdate
         * BaseStationKeypadHomeResponse
         * BaseStationKeypadPanicUpdate
         * BaseStationKeypadMenuPinResponse
